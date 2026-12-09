@@ -1,6 +1,10 @@
 # Iron & Oak
 
-Monorepo com frontend web, app mobile e shell desktop, montado com Bun + Turbo.
+Loja demo de motos Harley-Davidson — monorepo com frontend web, app mobile e shell desktop, montado com Bun + Turbo.
+
+🌐 **Demo online (web):** https://iron-oak-harley-main-web-ruan-inits-projects.vercel.app
+
+> Loja de demonstração: catálogo, preços e checkout são fictícios. O deploy na Vercel é o build estático do pacote web (`packages/web`).
 
 ## Visão geral
 
